@@ -1,5 +1,4 @@
 rpm -ivh /stage/middleware/AIX/bash-4.2-3.aix6.1.ppc.rpm
-wget 
 rpm -ivh  /stage/middleware/AIX/linux_tools/wget-1.8.1-1.aix4.3.ppc.rpm
 
 
@@ -19,3 +18,5 @@ rpm -U zlib-1.2.7-2.aix5.1.ppc.rpm
 rm gettext-0.17-1.aix5.1.ppc.rpm
 rm zlib-1.2.7-2.aix5.1.ppc.rpm
 rpm -ivh *.rpm
+
+chfs -a size=+10G /usr
