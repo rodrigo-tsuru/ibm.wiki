@@ -30,3 +30,17 @@ mkgroup id=997 dasadm1
 mkuser id=1004 pgrp=db2iadm1 groups=db2iadm1 home=/home/db2inst1 db2inst1 
 mkuser id=1003 pgrp=db2fadm1 groups=db2fadm1 home=/home/db2fenc1 db2fenc1 
 mkuser id=1002 pgrp=dasadm1 groups=dasadm1 home=/home/dasusr1 dasusr1
+
+
+WAS
+-------
+/etc/security/limits
+wasusr: 
+	stack = 32768
+	stack_hard = 32768
+	nofiles = 65536
+	nofiles_hard = 65536
+	nproc = 16384
+	nproc_hard = 16384
+	fsize = 6291453
+	fsize_hard = 6291453
