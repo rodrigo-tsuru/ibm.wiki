@@ -20,3 +20,13 @@ rm zlib-1.2.7-2.aix5.1.ppc.rpm
 rpm -ivh *.rpm
 
 chfs -a size=+10G /usr
+
+
+DB2
+-------
+mkgroup id=999 db2iadm1
+mkgroup id=998 db2fadm1
+mkgroup id=997 dasadm1
+mkuser id=1004 pgrp=db2iadm1 groups=db2iadm1 home=/home/db2inst1 db2inst1 
+mkuser id=1003 pgrp=db2fadm1 groups=db2fadm1 home=/home/db2fenc1 db2fenc1 
+mkuser id=1002 pgrp=dasadm1 groups=dasadm1 home=/home/dasusr1 dasusr1
